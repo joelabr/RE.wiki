@@ -1,2 +1,0 @@
-# Archive formats
-# Graphics formats
