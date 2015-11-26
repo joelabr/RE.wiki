@@ -1,7 +1,7 @@
 # ARCH
-An ARCH file is a type of archive. Each file in the archive is compressed with Byte Pair
-Encoding if compressed. (At the time this was written, no archive has been found where
-the files are not compressed.)
+An ARCH file is a type of archive. Each file in the archive is compressed with [Byte Pair
+Encoding] [1] if compressed. (At the time this was written, no archive have been found
+where the files are not compressed.)
 
 ## Header
 | Offset | Length | Description |
@@ -45,3 +45,5 @@ Each entry in the Name Index Table has the following structure:
 |--------|--------|-------------|
 | 0x00   | 0x2    | Index |
 | 0x02   | 0x2    | Name offset (in Name Table section) |
+
+[1]: https://en.wikipedia.org/wiki/Byte_pair_encoding "Byte Pair Encoding"
